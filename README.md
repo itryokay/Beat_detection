@@ -5,11 +5,9 @@
 Finds the onsets, tempo and beats in a music recording, and shows each
 stage of the analysis in a web app.
 
-By: [names and roll numbers]
-Live app: [your Streamlit link]
 
 ## Setup
-You need Python 3.10 or newer. Open a terminal in this folder and run:
+We need atleast Python 3.10. Open a terminal in this folder and run:
 
     pip install -r requirements.txt
 
@@ -26,7 +24,7 @@ click track. If the tempo is half or double the real speed, move the
 - requirements.txt: Python packages needed
 - sample_data/: a song to try
 
-No pre-trained models or calibration files are used.
+No pre-trained models or calibration files were used
 
 ## Sample song credit
 "Brain Dance" Kevin MacLeod (incompetech.com)
